@@ -12,7 +12,7 @@
   <rect width="1120" height="400" rx="10" fill="url(#skyBg)" stroke="#4c4a46" stroke-width="1.5"/>
   <path d="M 10,0 L 1110,0 Q 1120,0 1120,10 L 1120,32 L 0,32 L 0,10 Q 0,0 10,0 Z" fill="url(#tBar)"/>
   <text x="560" y="20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#eeeeec">binod@aws-cloud: ~/3d-contrib-skyline</text>
-  <text x="24" y="56" font-family="monospace" font-size="12.5" fill="#8ae234" font-weight="bold">binod@aws-cloud:~# ./skyline_3d --total="1,242" --peak="62"</text>
+  <text x="24" y="56" font-family="monospace" font-size="12.5" fill="#8ae234" font-weight="bold">binod@aws-cloud:~# ./skyline_3d --total="1,230" --peak="62"</text>
 
   <g transform="translate(860, 44)">
     <rect x="0" y="2" width="12" height="12" rx="2" fill="#3d1430"/>
